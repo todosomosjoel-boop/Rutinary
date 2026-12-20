@@ -1,3 +1,0 @@
-'use client';
-import AuthGuard from '@/components/AuthGuard';import AppShell from '@/components/AppShell';import PageHeader from '@/components/PageHeader';import Link from 'next/link';
-export default function Reports(){return <AuthGuard adminOnly><AppShell><PageHeader eyebrow="REPORTES" title="Reportes y progreso" text="El dashboard general concentra los indicadores de cumplimiento por usuario, año, mes y semana."/><section className="card report-link-card"><div><h2>Seguimiento general</h2><p>Utiliza los filtros del dashboard para comparar el avance de los cinco módulos respecto de las metas personales.</p></div><Link className="primary" href="/admin">Abrir dashboard general</Link></section></AppShell></AuthGuard>}

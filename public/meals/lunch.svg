@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" role="img" aria-labelledby="t d"><title id="t">Almuerzo</title><desc id="d">Plato animado con pollo, arroz y verduras.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef5ed"/><stop offset="1" stop-color="#f8eee1"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-opacity=".12"/></filter></defs>
+<rect width="420" height="260" rx="28" fill="url(#bg)"/><ellipse cx="210" cy="219" rx="128" ry="18" fill="#163c2d" opacity=".08"/>
+<g filter="url(#s)"><circle cx="210" cy="141" r="104" fill="#fff"/><circle cx="210" cy="141" r="84" fill="#f8faf8"/></g>
+<g><path d="M120 112c20-33 68-42 95-12 12 13 9 34-8 44-35 21-75 12-91-9-6-8-3-17 4-23z" fill="#d99b62"><animateTransform attributeName="transform" type="rotate" values="-1 168 121;2 168 121;-1 168 121" dur="3.8s" repeatCount="indefinite"/></path><path d="M139 108l48 27M153 98l45 24M128 122l45 24" stroke="#b16d3e" stroke-width="5" stroke-linecap="round"/></g>
+<g fill="#e7d190"><circle cx="260" cy="112" r="11"/><circle cx="282" cy="122" r="11"/><circle cx="255" cy="137" r="11"/><circle cx="279" cy="146" r="11"/><circle cx="300" cy="136" r="11"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="2.4s" repeatCount="indefinite"/></circle></g>
+<g fill="#55a760"><circle cx="260" cy="176" r="16"/><circle cx="287" cy="174" r="18"><animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="2.6s" repeatCount="indefinite" additive="sum"/></circle><circle cx="315" cy="169" r="15"/></g><circle cx="122" cy="174" r="18" fill="#eb704f"/><circle cx="146" cy="185" r="15" fill="#f3a14f"/>
+<text x="28" y="34" fill="#163c2d" font-size="17" font-family="system-ui" font-weight="700">ALMUERZO</text>
+</svg>
